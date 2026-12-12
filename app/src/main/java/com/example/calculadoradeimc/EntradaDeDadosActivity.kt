@@ -47,7 +47,7 @@ class EntradaDeDadosActivity : AppCompatActivity() {
                 (imc < 30.0) -> "Sobrepeso"
                 (imc < 35.0) -> "Obesidade Grau I"
                 (imc < 40.0) -> "Obesidade Grau II"
-                else -> "besidade Grau III"
+                else -> "Obesidade Grau III"
             }
 
             val intent = Intent(this, ResultadoActivity::class.java)
